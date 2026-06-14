@@ -1,0 +1,21 @@
+fastapi
+uvicorn
+sqlalchemy
+pymongo
+motor
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt==3.2.0
+python-multipart
+pydantic-settings
+email-validator
+requests
+# transformers
+# torch
+vaderSentiment
+google-auth
+google-generativeai
+boto3
+pymysql
+psutil
+

@@ -1,0 +1,4 @@
+2026-06-08 01:23:26,232 - app.system - INFO - ✅ System logging initialized successfully.
+2026-06-08 01:23:26,232 - app.system - ERROR - [ERROR] This is a test error to populate CloudWatch metric filters.
+2026-06-08 01:38:51,992 - app.system - INFO - ✅ System logging initialized successfully.
+2026-06-08 01:38:51,992 - app.system - WARNING - [WARNING] This is a test warning to populate CloudWatch metric filters.

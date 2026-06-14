@@ -1,0 +1,64 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Project specific large/unnecessary files
+*.tar.gz
+*.tar
+*.zip
+latest_extracted_backup/
+backend_test_log.txt
+debug_output*.txt
+reset_log.txt
+test_output.txt
+node-v20.11.1-win-x64/
+
+# Databases and Model Cache
+backend/local_model_cache/
+data/db/
+data/log/
+backend/mental_health_db.db
